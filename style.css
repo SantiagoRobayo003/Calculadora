@@ -1,0 +1,66 @@
+:root {
+  --colorBotones: #acacfc;
+  --colorFondoBotones:#a7a7ca57;
+  --colorBody: #2f2f36;
+  --colorFondo: #474747;
+  --colorNumeros: #ffffff;
+}
+
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+body {
+  background-color: var(--colorBody);
+}
+
+.container {
+  background-color: var(--colorFondo);
+  margin-top: 2rem;
+  width: 400px;
+  height: 600px;
+  border-radius: 1rem;
+  padding: 1rem 0.5rem;
+}
+
+.ventana {
+  background-color: #333;
+  width: 90%;
+  height: 200px;
+  border-radius: 1rem;
+}
+
+.container-elements{
+  display: grid;
+  grid-template-columns: repeat(4 , 1fr);
+  grid-template-rows: auto;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.button{
+  font-weight: bold;
+  width: 60px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+}
+
+.num{
+    color: var(--colorNumeros);
+    background-color: #666;
+}
+
+.signo{
+    color: var(--colorBotones);
+    background-color: var(--colorFondoBotones);
+}
+
+.igual{
+    color:#fff;
+    background-color: var(--colorBotones);
+}
